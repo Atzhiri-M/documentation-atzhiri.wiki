@@ -2,9 +2,7 @@
 
 ***
 
-![meow meow](https://gifdb.com/gifs/kawaii-aesthetic-anime-cute-kitten-f8w3t7r974n42skb.html)
-
-![Kitty](https://gifdb.com/gifs/kawaii-aesthetic-anime-cute-kitten-f8w3t7r974n42skb.html?embed=true)
+![meow](https://github.com/Atzhiri-M/documentation-atzhiri/blob/main/kawaii-aesthetic-anime-cute-kitten-f8w3t7r974n42skb.gif)
 
 Follow these steps:
 1. fjrhhr
