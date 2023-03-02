@@ -11,7 +11,7 @@
 
 5. Use the Equals Button: After tapping the arithmetic button, tap the equals button (=) to display the result of the calculation.
 
-**Important: Use the Clear button(optional)** If you make a mistake or want to start over, use the clear button (C) to clear the calculator screen.
+**Important:** Use the Clear button(optional). If you make a mistake or want to start over, use the clear button (C) to clear the calculator screen.
 
 **Note:** Use the Memory Buttons (Optional). Some calculator apps have memory buttons that allow you to store numbers for future use. If your calculator app has memory buttons, they will be labeled with an "M" followed by a number. You can store a number by inputting it into the calculator, then pressing the "M+" button. To recall a number, simply press the "M" button followed by the number you want to recall.
 
