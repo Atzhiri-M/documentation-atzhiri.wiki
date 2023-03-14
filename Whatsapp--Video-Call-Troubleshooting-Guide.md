@@ -1,5 +1,3 @@
-***
-
 
 If you're having trouble making video calls on WhatsApp, this guide provides step-by-step troubleshooting instructions to help you diagnose and solve the issue.
 
