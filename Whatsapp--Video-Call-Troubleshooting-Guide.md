@@ -1,5 +1,3 @@
-# Whatsapp  Video Call Troubleshooting Guide
-
 ***
 
 
