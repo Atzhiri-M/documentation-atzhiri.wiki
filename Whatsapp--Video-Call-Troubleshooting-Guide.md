@@ -16,7 +16,7 @@ Unable to make video calls on WhatsApp.
 **Causes:**
 * Poor internet connection.
 * Outdated app version.
-* Incompatible device or OS.
+* Incompatible device or OS(Operating System).
 * Low battery or power-saving mode.
 
 **Solutions:**
